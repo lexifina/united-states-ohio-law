@@ -1,0 +1,5 @@
+# CHARTER
+
+same to the council at the next regular meeting thereof; which objections the council shall cause to be entered in full on its journal. The mayor may approve or disapprove the whole or any item or part of an ordinance or resolution appropriating money. If the mayor does not sign or veto an ordinance or resolution after its passage or adoption, within the time specified, it shall take effect in the same manner as if the mayor had signed it. (Amended 11-3-98.)
+
+**Sec. 25. [Passing over mayor’s disapproval.]** When the mayor refuses to sign an ordinance or resolution, or part thereof, and returns it to the council with objections, the council shall, after the expiration of not less than one week, proceed to reconsider it and if upon reconsideration the resolution or ordinance or part or item thereof disapproved by the mayor be approved by the council, by as great a majority as required for its original passage, it shall take effect without the signature of the mayor. In all such cases the votes shall be taken by "yeas" and "nays" and entered on the journal. (Amended 11-3-98.)
