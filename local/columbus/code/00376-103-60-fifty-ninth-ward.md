@@ -1,0 +1,5 @@
+# 103.60 Fifty-Ninth Ward.
+
+The boundaries of the Fifty-Ninth Ward are hereby established to include the following territory: Beginning at the intersection of Bethel Road and Reed Road, south on centerline of Reed Road to Henderson Road and the south right-of-way line of Henderson Road, continuing along said right of way southeast, east, northeast, east to the Olentangy River, north on the centerline of the Olentangy River to a point being on an air line extension of Bethel Road, west along said air line to the east right of way of the Olentangy River Road, north along said right of way to a point where the corporation line turns west, following said corporation line west, south, west along Bethel Road,
+
+south, west, south to the C & O Railroad right of way, north along said right of way to a point where said corporation line intersects Bethel Road, west along the centerline of Bethel Road to the place of beginning, and shall also include that territory annexed to the city of Columbus by Ordinance No. 256-83, passed February 7, 1983; and Ordinance No. 1590-84, passed September 10, 1984. (Ord. 526-86.)
