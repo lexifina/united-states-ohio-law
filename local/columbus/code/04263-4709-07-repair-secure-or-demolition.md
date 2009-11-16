@@ -1,0 +1,3 @@
+# 4709.07 Repair, secure or demolition.
+
+Any building or structure declared and placarded as a hazardous building by the director shall be brought to a safe condition by being secured and maintained in accordance with Chapter 4707, or razed within a reasonable time as ordered by the code enforcement officer or director. Failure to bring the building or structure into a safe condition is a violation of this code as specified in C.C. Section 4701.15, such that the director may initiate any proper legal action, and/or referral of the property to the safe neighborhood review board for an appropriate hearing and finding. (Ord. 0946-04 § 2 (part); Ord. 897-05 § 5 (part); Ord. 374-06 § 10; Ord. No. 1443-2009, § 13, 11-16-2009)
