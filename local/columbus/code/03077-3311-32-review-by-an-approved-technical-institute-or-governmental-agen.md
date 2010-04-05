@@ -1,0 +1,5 @@
+# 3311.32 Review by an approved technical institute or governmental agency.
+
+Where an application for a zoning clearance is for a new structure or an enlargement of an existing structure in the floodway, the director, when necessary, may submit a copy of the accompanying site plan and specifications to a technical institute or other governmental agency approved by the director as competent to analyze and evaluate the impact of the proposed structures on the floodway. The technical institute or governmental agency shall make an analysis and report on the increase in the flood stage as a result of the proposed structures and means by which the impact of the structure could be minimized as set forth in Section 3385.08. Where there is a fee required by the aforementioned technical institute or governmental agency, the analysis and report shall be made at the expense of the applicant. The report and recommendations for or against approval of the site plans and specifications or for modifications thereof shall be submitted to the director.
+
+(Ord. 577-84; Ord. 1272-01 § 1 (part); Ord. No. 0455-2010, § 44, 4-5-2010)
