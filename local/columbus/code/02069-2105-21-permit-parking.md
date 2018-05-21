@@ -1,0 +1,10 @@
+# 2105.21 Permit parking.
+
+Whenever the service director determines that on-street parking congestion in a particular district is such that the restriction or prohibition of parking during
+
+(Columbus #77, 10/23) 480
+certain hours of the day and days of the week is necessary to reduce hazardous traffic conditions and to promote the health, safety and welfare of the district by providing adequate parking spaces to gain access to residences, businesses, and institutions, permit parking may be authorized in such districts. Such authorization shall be made only after a parking study has been conducted by the department of public service and shall be implemented by regulations promulgated by the service director pursuant to Section 2105.03 of the City Codes. The issuance or renewal of a permit under this section shall not be granted until all outstanding parking infractions under the city code are paid in full. The establishment of permit parking shall not conflict with any other restrictions contained in this traffic code.
+
+(Ord. 1711-79; Ord. 1909-01 § 1 (part); Ord. 0867-2006 § 1 (part); Ord. No. 0128-2009, § 1, 2-9-2009; Ord. No. 1909-2013, § 1, 9-9-2013; Ord. No. 1189-2018, §§ 2, 3, 5-21-2018)
+
+*Editor’s note*—It should be noted that § 1 of Ord. No. 1909-2013, adopted September 9, 2013, provides "That the Director of Public Service is hereby authorized and directed to impose a twelve (12) month moratorium on the consideration or approval of petitions seeking to establish or otherwise expand residential district permit parking pursuant to Section 2105.21 of the Columbus City Code and the rules and regulations adopted as required by that section within the boundaries of King Avenue on the north, Olentangy River on the west, I-670 on the south, and Norfolk Southern Railroad Right-of-way East of Fourth Street on the east. This moratorium will commence on September 16, 2013 and will conclude on September 16, 2014. During this time period, no petitions will be accepted for submittal by the Department of Public Service."
