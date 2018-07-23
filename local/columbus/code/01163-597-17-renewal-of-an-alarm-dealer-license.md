@@ -1,0 +1,3 @@
+# 597.17 Renewal of an Alarm Dealer License
+
+All alarm dealers licensed in accordance with the terms of Chapter 597 shall have their license renewed for each succeeding year prior to the date of expiration, if applicable fee requirements and other requirements of the Columbus City Codes are met. Failure to renew an Alarm Dealer License prior to the date of expiration shall result in a late fee in the amount of fifty dollars ($50.00) and must be paid prior to the issuance of a valid Alarm Dealer License. A renewal may be denied if an alarm dealer’s current license is revoked pursuant to the provisions of Section 597.23. (Ord. No. 1497-2017, § 2, 6-19-2017; Ord. No. 2028-2018, § 1, 7-23-2018)
