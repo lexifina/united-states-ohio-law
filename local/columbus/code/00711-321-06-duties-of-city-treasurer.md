@@ -1,0 +1,5 @@
+# 321.06 Duties of city treasurer.
+
+The city treasurer shall deposit daily all the funds of the city which may be in the city treasurer's possession or which shall come therein, less a sum adequate to meet daily needs, which sum must be approved by the commission. All deposits and withdrawals shall be made in accordance with the determination of the commission. If at any time for any cause the commission shall not have secured sufficient depositories as provided in this chapter, and in all cases where money has been removed from a depository, and until sufficient depositories shall have been provided, such monies shall be and remain in the custody of the city treasurer, who shall be custodian thereof, the same as if no depository had been created. By the tenth day of each month, the city treasurer shall render to the commission a statement showing in detail all transactions with the depositories during the preceding month, and the balance on deposit to the credit of the city, and the balance in the hands of the city treasurer at the end of the month.
+
+(Ord. 1796-75; Ord. No. 2019-2021, § 1, 7-26-2021)
