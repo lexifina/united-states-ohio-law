@@ -1,0 +1,15 @@
+# 2113.08 Tampering with traffic control devices prohibited.
+
+(a) No person, without lawful authority, shall do any of the following:
+
+(1) Knowingly move, deface, damage, destroy, or otherwise improperly tamper with any traffic control device; any railroad sign or signal; or any inscription, shield, or insignia on the device, sign or signal; or any part of the device, sign or signal;
+
+(2) Knowingly drive upon or over any freshly applied pavement marking material on the surface of a roadway while the marking material is in an undried condition and is marked by flags, markers, signs or other devices intended to protect it;
+
+(3) Knowingly move, damage, destroy or otherwise improperly tamper with a maintenance hole cover.
+
+(b) (1) Except as otherwise provided in this division, whoever violates division (a)(1) or (3) of this section is guilty of a misdemeanor of the third degree. If the violation of division (a)(1) or (3) of this section creates a risk of physical harm to any person, the offender is guilty of a misdemeanor of the first degree. This section shall not apply if a violation of division (a)(1) or (3) causes serious physical harm to property that is owned, leased, or controlled by a state or local authority.
+
+(2) Except as otherwise provided in this division, whoever violates division (a)(2) of this section is guilty of a minor misdemeanor. If, within one (1) year of the offense, the offender previously has been convicted of or pleaded guilty to one (1) predicate motor vehicle or traffic offense, whoever violates division (a)(2) of this section is guilty of a misdemeanor of the fourth degree. If, within one (1) year of the offense, the offender previously has been convicted of two (2) or more predicate motor vehicle or traffic offenses, whoever violates division (a)(2) of this section is guilty of a misdemeanor of the third degree.
+
+(ORC 4511.17; Ord. 1849-90: Ord. 2120-03 § 1 (part); Ord. No. 2019-2021, § 1, 7-26-2021)
