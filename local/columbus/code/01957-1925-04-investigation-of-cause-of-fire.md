@@ -1,0 +1,11 @@
+# 1925.04 Investigation of cause of fire.
+
+(a) The chief of the division of fire or designee shall investigate the cause, origin and circumstances of every fire or explosion occurring in the municipality, as determined by the rules of the chief of the division of fire, by which property has been destroyed or damaged, and shall make an investigation to determine whether the fire or explosion was the result of accident, carelessness or design. Such investigation shall begin immediately upon the occurrence of such a fire or explosion.
+
+(b) Every fire shall be reported in writing to the Bureau of Fire Prevention within two days after the occurrence of the same, by the division of fire officer in whose jurisdiction such a fire has occurred. Such report shall be in such form as shall be prescribed by the chief of the division of fire and shall contain a statement of facts relating to the cause, origin and circumstances of such fire, injury to persons, and extent of the damage thereof, and the insurance upon such property, and such other information as may be required.
+
+(c) Fire investigators shall investigate the cause, origin and circumstances of every fire occurring in the municipality which is of a suspicious nature or which involves loss of life or in which a substantial amount of property has been damaged or destroyed. In these situations the fire investigator shall immediately be notified of the facts: the division of fire officer in whose jurisdiction such a fire occurred shall immediately take charge of the physical evidence and, in order to preserve such physical evidence, shall take means to prevent access by any person to such building, structure or premises until such evidence has been properly processed or until the arrival of the fire investigator. The division of fire officer in whose jurisdiction such a fire has occurred shall assist the fire investigator in the investigation of the incident and shall cooperate with the fire investigator in the collection of evidence and in the prosecution of the case.
+
+(d) The division of police, upon request of the chief of the division of fire, shall assist the fire investigators in the investigation of any fire which, in the fire investigators opinion, is of suspicious origin.
+
+(Ord. 40-85; Ord. No. 2019-2021, § 1, 7-26-2021)
