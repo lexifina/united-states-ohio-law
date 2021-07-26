@@ -1,0 +1,5 @@
+# 3115.02 Creation—Membership terms.
+
+The Columbus art commission is created and established. The commission shall consist of ten (10) citizens of the city appointed by the mayor with the approval of council. The members of the commission shall be experienced and interested in the arts of architecture, landscape architecture, sculpture, painting or other similar arts and works of art and shall serve without compensation for a term of five (5) years, except that the terms of the original members shall be two (2) for one (1) year, two (2) for two (2) years, two (2) for three (3) years, two (2) for four (4) years, and two (2) for five (5) years. The commission shall annually select from its membership a chairperson who shall preside over its meetings and a vice-chairperson who shall serve in the absence of the chairperson. A majority of the members shall constitute a quorum and a majority vote of those present shall be required for any action by the commission. (Ord. 1136-60; Ord. No. 2019-2021, § 1, 7-26-2021)
+
+---
