@@ -1,0 +1,10 @@
+# 4109.08 Emergency orders.
+
+(A) Whenever the building official determines that any building, structure or part thereof is in such hazardous condition that, in the building official's opinion, it presents an unreasonable and imminent threat to the life or safety of any person or persons, the building official may issue an emergency order to the owner citing the hazard and requiring that action be taken to abate the hazard. An order issued pursuant to this subsection shall be complied with immediately without right of appeal before compliance, and shall require only such action as the building official deems to be the minimum necessary to remove the immediate threat to life or limb. If the order is not immediately complied with or if for any reason the order cannot be immediately served, then the building official shall cause the emergency action to be taken and to that end shall have authority to contract on behalf of the city for services, materials and equipment, costs thereof to be recovered from the owner. If the owner fails to reimburse the city within 60 days of receiving a bill, costs may be recovered through civil suit or charged against the land on which the building or structure was located as a municipal lien.
+
+(B) If necessary to protect the life and safety of the occupants or the general public, the building official shall order that the building or structure be immediately vacated and not be reoccupied until compliance with the order is effected.
+
+(Columbus #70, 11/21)
+(C) In disaster situations such as result from a tornado, hurricane, earthquake, fire conflagration, flood, or a similar disaster, involving many buildings, where by reason of damage any building or structure has been rendered dangerous to persons or property, the building official shall immediately issue an emergency condemnation order retiring the existence of such an emergency and requiring that such action be taken as the building official deems necessary to meet the emergency.
+
+(Ord. 2121-94; Ord. No. 2019-2021, § 1, 7-26-2021)
