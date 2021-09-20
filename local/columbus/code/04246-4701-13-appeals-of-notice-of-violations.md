@@ -1,0 +1,3 @@
+# 4701.13 Appeals of notice of violations.
+
+Appeals of any notice of violation for an alleged violation of this Nuisance Abatement Code issued by the department shall be made in writing within fifteen (15) days of the date service of the notice of violation, pursuant to the requirements prescribed in Columbus City Code Chapter 4509. Any person affected by a notice of violation in connection with this Nuisance Abatement Code may request and shall be granted a hearing before the property maintenance appeals board on all matters set forth in such notice of violation. (Ord. 0946-04 § 2 (part); Ord. 897-05 § 1 (part); Ord. No. 2328-2021, § 36, 9-20-2021)
