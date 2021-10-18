@@ -1,0 +1,3 @@
+# 2101.062 Collector's vehicle
+
+Collector's vehicle means any motor vehicle or agricultural tractor or traction engine that is of special interest, that has a fair market value of one hundred dollars or more, whether operable or not, and that is owned, operated, collected, preserved, restored, maintained, or used essentially as a collector's item, leisure pursuit, or investment, but not as the owner's principal means of transportation. "Licensed collector's vehicle" means a collector's vehicle, other than an agricultural tractor or traction engine that displays current, valid license tags issued under Chapter 2135 of Columbus City Code. (Ord. No. 1811-2021, § 1, 10-18-2021)
