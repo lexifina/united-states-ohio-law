@@ -1,0 +1,4 @@
+# 329.26 Processes for awarding professional service contracts exceeding fifty thousand dollars ($50,000.00).
+
+(a) Any professional service contract which the city agency expects to cost in excess of fifty thousand dollars ($50,000.00) must be awarded either through the process specified in Section 329.27 or the process specified in Section 329.28. The choice between the two (2) processes is within the discretion of the city agency.
+(b) In using Section 329.27 or 329.28, the director of a city agency may, at their discretion, promulgate rules and regulations to allow for a "prequalification process." The purpose of a prequalification process is to allow an agency to accept statements of qualification from offerors on an annual or biennial basis. (Ord. No. 3062-2014, § 3, 12-15-2014; Ord. No. 1823-2022, § 1, 7-11-2022)
