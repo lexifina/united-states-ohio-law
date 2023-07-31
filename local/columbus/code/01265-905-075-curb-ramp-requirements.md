@@ -1,0 +1,5 @@
+# 905.075 Curb ramp requirements.
+
+All curb ramps constructed, reconstructed, or repaired shall comply with the Americans with Disabilities Act of 1990 and any subsequent modifications or amendments thereto, current Construction and Material Specifications of Columbus (CMSC), current City of Columbus Standard Construction Drawings, and applicable rules and regulations. In order to maintain a compliant Pedestrian Accessibility Route as defined by the Americans with Disabilities Act of 1990, off-premises public curb ramps and other necessary accommodations including pedestrian pushbuttons shall be required opposite the public curb ramps built or reconstructed by a developer adjacent to the property or by a public agency constructing an improvement. Said off-premises public curb ramps and other necessary accommodations including pedestrian pushbuttons shall be eligible for reimbursement according to the provisions of Section 4307.29(H).
+
+(Ord. No. 1713-2010, § 1, 12-13-2010; Ord. No. 2019-2021, § 1, 7-26-2021; Ord. No. 1984-2023, § 2, 7-31-2023)
