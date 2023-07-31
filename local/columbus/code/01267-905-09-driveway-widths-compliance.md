@@ -1,0 +1,5 @@
+# 905.09 Driveway widths—Compliance.
+
+No single driveway entrance shall exceed thirty-five (35) feet in width at the curb line or edge of pavement without the consent of the Director. Only where traffic conditions, type of vehicle and/or volume of traffic using the proposed driveway entrance warrant may this maximum width be exceeded, but only with the Director’s written consent. Where such driveway entrance is built, it must be built as a street intersection in accordance with current standard drawings and CMSC on file in the Department. Upon proper application and payment of the required fee by the owner of the premises, or the owner’s authorized agent, and approval by the Director, a driveway entrance permit in excess of thirty-five (35) feet may be issued. All new driveway entrances shall be constructed so as to maintain a minimum of six-foot of clearance from existing water fire hydrants.
+
+(Ord. 588-06 § 2 (part); Ord. No. 0128-2009, § 1, 2-9-2009; Ord. No. 1984-2023, § 2, 7-31-2023)
