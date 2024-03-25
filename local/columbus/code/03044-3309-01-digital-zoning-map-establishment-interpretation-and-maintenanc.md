@@ -1,0 +1,7 @@
+# 3309.01 Digital zoning map establishment, interpretation and maintenance.
+
+Columbus city council has adopted the Official Zoning Map (also known as the "Digital Zoning Map" or "Zoning Map") in digital form and deems the Digital Zoning Map to be the Official Zoning Map for the city of Columbus. This map contains the districts as described in the 2024 Zoning Code and conforms to provisions of the 2024 Zoning Code and all ordinances and laws related to zoning that are now in effect and which in the future may be in effect. This map also contains the districts and all overlay boundaries as described in this Zoning Code and conforms to provisions of this Zoning Code and all ordinances and laws related to zoning that are now in effect and which in the future may be in effect.
+
+The repository for the Official Zoning Map, in any form including digital, is the Department. Responsibility for maintenance of the Official Zoning Map is established in the Department.
+
+The Director has the authority to determine what districts an unnamed use is of similar enough character and nature to warrant inclusion in and may publish such determinations. The Director also has the authority to make determinations as to district boundaries when a conflict exists in determining exact district boundaries as indicated on the Official Zoning Map. (Ord. 577-84; Ord. 1272-01 § 1 (part); Ord. 179-03 § 1; Ord. 1284-04 § 3; Ord. No. 0830-2024, § 1, 3-25-2024)
