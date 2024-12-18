@@ -1,0 +1,7 @@
+# 904.01 Purpose and scope of chapter.
+
+The purpose of this chapter is to provide for the regulation of privately owned amenities to, or the limited use and occupation of sidewalk or other real property within the public right-of-way in the city and to set forth the policies of the city related thereto. It shall be the policy of the city to maximize the available space for pedestrian movement within the sidewalk and other similar public rights-of-way, including within the area surrounding and adjacent to curb ramps or wheelchair ramps, which shall be free from obstruction by bicycles, shared mobility devices and other similar vehicles or devices. The Director may promulgate reasonable rules and regulations, which may include the regulation of mobility devices as defined under Section 2101.186, shared mobility device vendors as defined under Section 2101.59, and low-speed micromobility devices as defined under Ohio Revised Code Section 4511.01(WWW), to carry out the policies of the city. Such rules shall be consistent with this chapter. Nothing in this chapter shall relieve the applicant from the responsibility to obtain those additional permits required by Columbus City Codes, Chapters 902, 903, 905, and 910 or any other Columbus City Code Chapters that might be relative to the installation proposed by the applicant.
+
+(Ord. 1879-02 § 1 (part); Ord. 1987-2008 Attach. 1 (part); Ord. No. 1984-2023, § 2, 7-31-2023; Ord. No. 2851-2024, § 1, 12-18-2024)
+
+---
