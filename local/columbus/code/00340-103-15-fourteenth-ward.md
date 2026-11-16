@@ -1,0 +1,5 @@
+# 103.15 Fourteenth Ward.
+
+The boundaries of the Fourteenth Ward are hereby established to include the following territory: Beginning at the intersection of West Fourth Avenue and North High Street, west on the centerline of West Fourth Avenue to Harrison Avenue, south on the centerline of Harrison Avenue to Second Avenue, west on the centerline of Second Avenue to the Olentangy River, south on the centerline of the Olentangy River to Goodale Street, west on the centerline of Goodale Street to the west right of way of the C &
+
+O Railroad, then following said right of way southeast to the west bank of the Olentangy River, then following west bank south and southeast to a point that would be an air line extension of the Dublin Avenue centerline, then west following said air line and centerline extension to the centerline of the Scioto River, then south following the centerline of the Scioto River and east to a point where the river starts south, then east on an air line extension of the Long Street centerline and existing centerline to High Street, north on the centerline of High Street to the place of beginning. (Ord. 2635-80.)
