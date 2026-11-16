@@ -1,0 +1,3 @@
+# 2501.02.1.4 Isolation of hazardous operations.
+
+Isolation of hazardous operations; provided, however, that the fire code official may require the installation of fire safety devices or systems (fire extinguishers, fire alarms, fire detection devices, sprinklers or similar systems) where, such devices or systems are necessary to provide safety to life and property. In lieu of requiring the installation of safety devices or systems, or when necessary to secure safety in addition thereto, the fire code official may prescribe limitations on the handling and storage of materials or substances or upon operations that are liable to cause fire, contribute to the spread of fire, or endanger life or property.
