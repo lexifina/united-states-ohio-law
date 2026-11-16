@@ -1,0 +1,3 @@
+# 103.32 Thirty-First Ward.
+
+The boundaries of the Thirty-First Ward are hereby established to include the following territory: Beginning at West Broad Street and Clarendon Avenue, south on centerline of Clarendon to Sullivant Avenue, east on centerline of Sullivant to Whitethorne Avenue, south on centerline of Whitethorne to Mound Street, west on centerline of Mound to Richardson Avenue, north on centerline of Richardson to Whitehead Road, west on centerline of Whitehead to Harris Avenue, north on centerline of Harris Avenue to Sullivant Avenue, west on centerline of Sullivant to Hague Avenue, north on centerline of Hague to beginning. (Ord. 1016-73.)
