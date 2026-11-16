@@ -1,0 +1,3 @@
+# 2550.04.3 Adoption and incorporation of Federal Regulations.
+
+Title 49 of the Code of Federal Regulations, (49 CFR) Subchapter C - Hazardous Materials Regulations, Part 171 - General Information, Regulations, and Definitions; Part 172 - Hazardous Materials Tables and Hazardous Materials Communications Regulations; Part 173 - Shippers - General Requirements for Shipments and Packagings; and Part 177 - Carriage By Public Highway, governing the transportation of hazardous materials in commerce on highways are hereby adopted by the City of Columbus to ensure the application of those requirements to the city’s streets.
