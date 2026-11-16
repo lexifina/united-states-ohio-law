@@ -1,0 +1,3 @@
+# 2101.07 Commercial tractor.
+
+"Commercial tractor" means every motor vehicle having motive power designed or used for drawing other vehicles and not so constructed as to carry any load thereon, or designed or used for drawing other vehicles while carrying a portion of such other vehicles, or the load thereon, or both. (ORC 4511.01(I); Ord. 1579-72.)
