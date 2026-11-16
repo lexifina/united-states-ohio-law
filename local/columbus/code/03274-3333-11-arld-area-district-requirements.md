@@ -1,0 +1,3 @@
+# 3333.11 ARLD area district requirements.
+
+In an ARLD area district no building shall be erected or altered except on a lot of record with an area which equals or exceeds 2,500 square feet in area per dwelling unit if an interior lot or 1,500 square feet per dwelling unit if a corner lot for an apartment house, dwelling containing three or more dwelling units, town house development, apartment complex, or multiple-dwelling development, each as defined in Chapter 3303, C.C. A multiple-dwelling development or an apartment complex shall be on a single lot of 20,000 square feet or more in area. (Ord. 1506-86.)
