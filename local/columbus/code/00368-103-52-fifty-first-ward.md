@@ -1,0 +1,3 @@
+# 103.52 Fifty-First Ward.
+
+The boundaries of the Fifty-First Ward are hereby established to include the following territory: Beginning at Moler Road and Lockbourne Avenue, south on centerline of Lockbourne to Faber Avenue, east on centerline of Faber to Fairwood Avenue, south on centerline of Fairwood to Watkins Road, east on centerline of Watkins and continuing easterly across Alum Creek Drive to a point where Watkins Road turns south (this point being in the boundary line for Ward 44) north along the boundary line from said point to Alum Creek, north along the centerline of Alum Creek to a point representing an air line extension of Moler Road, westerly along said air line (across Alum Creek Drive) and the centerline of Moler Road to beginning. (Ord. 476-73.)
