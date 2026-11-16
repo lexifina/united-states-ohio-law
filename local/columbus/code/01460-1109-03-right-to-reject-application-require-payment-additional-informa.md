@@ -1,0 +1,3 @@
+# 1109.03 Right to reject application, require payment, additional information.
+
+The council reserves the right to reject any application for water free of charge, and may require at any time the payment of any bill, or part of any bill, for water supplied such hospital or institution, which in its judgment is deemed just and reasonable. The clerk of the city council upon recommendation of the committee on water of the council, may demand of any hospital or institution applying for or receiving water free of charge or at a special rate, a detailed statement for any certain period of its revenues and expenditures and specific information regarding the work it has done. Such report shall be filed with the city clerk within ten (10) days after demand is made. (Sec. 44.31.)
