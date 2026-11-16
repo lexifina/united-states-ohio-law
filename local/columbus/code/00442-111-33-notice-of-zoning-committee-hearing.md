@@ -1,0 +1,10 @@
+# 111.33 Notice of zoning committee hearing.
+
+(a) Unless otherwise directed by council or its zoning committee, with respect to any proposed ordinance to rezone, redistrict, or grant a variance to the zoning for one (1) or more parcels of land as listed on the tax duplicate, the city clerk shall give notice, as required in city codes 3307.12 and 3310.07 of the time
+
+(Columbus #70, 11/21) 36
+and place thereof in the legal publication of the city of Columbus, the City Bulletin, and shall mail written notices of the time and place of public hearing thereon before council or its zoning committee, at least ten (10) days prior to the date of such public hearing, to all owners of such parcel or parcels and to all the owners of property abutting and directly across the street from such parcel or parcels, to the addresses of such owners appearing on the affidavit submitted with the application for rezoning or zoning variance pursuant to city codes 3310.05 and 3307.12, respectively, and to such other list or lists as may be specified by council or its zoning committee, provided that in the event the address of any owner on such list or lists is shown to be in care of a bank or mortgage company, the notice shall be mailed to such owner at the address of the premises involved.
+
+(b) In the event the applicant secures permission from city council or the zoning committee chairperson to reschedule the public hearing after notices have already been mailed by the city clerk, applicant shall pay a service fee of fifty dollars ($50.00) to cover the cost of handling and mailing up to fifty (50) copies of a subsequent notice plus one dollar ($1.00) for each copy handled and mailed in excess of fifty (50). The city clerk shall assess such fee which shall be payable to the city treasurer.
+
+(c) The city clerk shall notify persons identified in subsection (a) of this section of the hearing on any proposed ordinance to amend the zoning map or grant a variance which is rescheduled or tabled unless said ordinance was tabled or rescheduled during the original hearing to a specific date for hearing before council. (Ord. 184-94; Ord. 2301-00 § 3 (part).)
