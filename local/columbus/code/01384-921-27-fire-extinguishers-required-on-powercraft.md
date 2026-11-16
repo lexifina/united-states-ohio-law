@@ -1,0 +1,9 @@
+# 921.27 Fire extinguishers required on powercraft.
+
+(A) Except those powercraft propelled by an electric motor and those less than twenty-six (26) feet in length designed for use with an outboard motor, of open construction, and not carrying passengers for hire, all powercraft shall carry fire extinguishers as prescribed in this section. The fire extinguishers shall be capable of extinguishing a burning gasoline fire, shall be so placed as to be readily accessible and in such condition as to be ready for immediate and effective use and shall comply with minimum or higher standards for such extinguishers then prevailing as prescribed by the United States Coast Guard.
+
+(B) Class A and Class 1 powercraft shall carry at least one (1) B-1 fire extinguisher. Class 2 powercraft shall carry at least two (2) B-1 fire extinguishers or at least one (1) B-2 fire extinguisher. Class 3 powercraft shall carry at least three (3) B-1 fire extinguishers, or at least one (1) B-1 and one (1) B-2 fire extinguisher. A B-1 fire extinguisher is one containing a minimum of one and one-fourth (1-¼) gallons foam, four (4) pounds carbon dioxide, two (2) pounds dry chemical, two and one-half (2-½) pounds halon, or another extinguishing material approved by the United States Coast Guard, in a quantity approved by the United States Coast Guard, for such use. A B-2 fire extinguisher is one containing a minimum of two and one-half (2-½) gallons foam, fifteen (15) pounds carbon dioxide, ten (10) pounds dry chemical, ten (10) pounds halon or another extinguishing material approved by the United States Coast Guard, in a quantity approved by the United States Coast Guard, for such use.
+
+(C) No person shall operate or permit to be operated on the waterways of the city any powercraft that does not comply with this section.
+
+(Ord. 805-05 § 1 (part).)
