@@ -1,0 +1,3 @@
+# 103.28 Twenty-Seventh Ward.
+
+The boundaries of the Twenty-Seventh Ward are hereby established to include the following territory: Beginning at East Main Street and Gould Road, north on centerline of Gould Road to Maryland Avenue, east on centerline of Maryland to Chesterfield Road, north on centerline of Chesterfield to Ruhl Avenue, east on centerline of Ruhl and its extension to the Penn Central Railroad right-of-way, south along the Penn Central Railroad right-of-way to East Main Street, west on centerline of Main to Gould Road, this being the intersection of Gould Road and East Main Street and the point of beginning. (Ord. 1693-73.)
