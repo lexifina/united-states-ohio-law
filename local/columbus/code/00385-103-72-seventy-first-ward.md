@@ -1,0 +1,3 @@
+# 103.72 Seventy-First Ward.
+
+The boundaries of the Seventy-First Ward are hereby established to include the following: Beginning at the Corporation line of Worthington and Columbus at I-270, then east on the centerline of I-270 to the centerline of Sancus Boulevard, then north along the centerline of Sancus Boulevard to Lazelle Road, which is a point on the Franklin-Delaware county line, then west along said county line to its intersection with State Route 23, then south along the centerline of State Route 23 to its intersection with I-270, excluding the Sharon Township islands contiguous to or near Flint Road. (Ord. 3017-89: Ord. 2156-05 § 1 (part).)
