@@ -1,0 +1,3 @@
+# 103.17 Sixteenth Ward.
+
+The boundaries of the Sixteenth Ward are hereby established to include the following territory: Beginning at Maynard Avenue and North High Street, east on centerline of Maynard to the Penn Central Railroad right-of-way, south along the Penn Central right-of-way to Eleventh Avenue, west on centerline of Eleventh Avenue to Indianola Avenue, north on centerline of Indianola to Fourteenth Avenue, east on centerline of Fourteenth Avenue to Summit Street, north on centerline of Summit to Lane Avenue, west on centerline of Lane to High Street, north on centerline of High to beginning. (Ord. 881-73.)
