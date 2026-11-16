@@ -1,0 +1,3 @@
+# 103.31 Thirtieth Ward.
+
+The boundaries of the Thirtieth Ward are hereby established to include the following territory: Beginning at Dublin-Granville Road E. (Route 161) and Karl Road, south on centerline of Karl Road to a point representing an air line extension of the south property line of the lots on the south side of Boxwood Drive, west along an air line from said point to Interstate Route 71, south along the centerline of Route 71 to Morse Road, west on centerline of Morse Road to the Penn Central Railroad right-of-way, north along the right-of-way of said railroad to Dublin-Granville Road, east on centerline of Dublin-Granville Road to beginning. (Ord. 476-73.)
