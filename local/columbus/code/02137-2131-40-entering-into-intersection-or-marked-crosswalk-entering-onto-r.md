@@ -1,0 +1,5 @@
+# 2131.40 Entering into intersection or marked crosswalk; entering onto railroad grade crossing.
+
+(a) No driver shall enter an intersection or marked crosswalk or drive onto any railroad grade crossing unless there is sufficient space on the other side of the intersection, crosswalks or grade crossing to accommodate the vehicle the driver is operating without obstructing the passage of other vehicles, pedestrians, or railroad trains, notwithstanding any traffic control signal indication to proceed.
+
+(b) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one (1) year of the offense, the offender previously has been convicted of or pleaded guilty to one (1) predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one (1) year of the offense, the offender previously has been convicted of two (2) or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree. (ORC 4511.712; Ord. 1170-75: Ord. 2120-03 § 1 (part).)
