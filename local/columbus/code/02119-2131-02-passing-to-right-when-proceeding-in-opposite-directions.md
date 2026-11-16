@@ -1,0 +1,5 @@
+# 2131.02 Passing to right when proceeding in opposite directions.
+
+(a) Operators of vehicles proceeding in opposite directions shall pass each other to the right, and upon roadways having width for not more than one (1) line of traffic in each direction, each operator shall give to the other one-half (½) of the main traveled portion of the roadway or as nearly one-half (½) as is reasonably possible.
+
+(b) Except as otherwise provided in this division, whoever violates this section is guilty of a minor misdemeanor. If, within one (1) year of the offense, the offender previously has been convicted of or pleaded guilty to one (1) predicate motor vehicle or traffic offense, whoever violates this section is guilty of a misdemeanor of the fourth degree. If, within one (1) year of the offense, the offender previously has been convicted of two (2) or more predicate motor vehicle or traffic offenses, whoever violates this section is guilty of a misdemeanor of the third degree. (ORC 4511.26; Ord. 1579-72: Ord. 2120-03 § 1 (part).)
