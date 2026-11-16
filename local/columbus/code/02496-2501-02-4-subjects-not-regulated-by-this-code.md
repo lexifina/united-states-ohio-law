@@ -1,0 +1,3 @@
+# 2501.02.4 Subjects not regulated by this code.
+
+Where applicable standards or requirements are not set forth in this code, or are contained in other laws, codes, regulations, ordinances or bylaws adopted by the jurisdiction, compliance with applicable standards of the National Fire Protection Association or other nationally recognized fire safety standards, as approved, shall be deemed as prima facie evidence of compliance with the intent of this code. Nothing herein shall derogate from the authority of the fire code official to determine compliance with codes or standards for those activities or installations within the fire coded official's jurisdiction or responsibility.
