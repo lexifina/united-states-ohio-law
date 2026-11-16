@@ -1,0 +1,3 @@
+# 103.35 Thirty-Fourth Ward.
+
+The boundaries of the Thirty-Fourth Ward are hereby established to include the following territory: Beginning at Shady Lane Road and East Main Street, east on centerline of Main Street to Interstate Route 270, south on centerline of Route 270 to Livingston Avenue, west on centerline of Livingston Avenue to Big Walnut Creek, south along Big Walnut Creek to Interstate Route 70, west on centerline of Route 70 to Hamilton Road, north on centerline of Hamilton Road to the Columbus-Whitehall corporation line, easterly along the said corporation line to Shady Lane Road, north on centerline of Shady Lane to beginning. (Ord. 476-73.)
