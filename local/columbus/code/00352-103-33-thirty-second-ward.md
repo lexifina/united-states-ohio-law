@@ -1,0 +1,3 @@
+# 103.33 Thirty-Second Ward.
+
+The boundaries of the Thirty-Second Ward are hereby established to include the following territory: Beginning at Georgesville Road and Atlanta Drive, easterly on the centerline of Atlanta Drive to Sullivant Avenue, continuing easterly on the centerline of Sullivant to Hague Avenue, north on centerline of Hague Avenue to Broad Street, west on centerline of Broad Street to the Columbus Corporation Line at approximately 3485, following the Corporation Line from said point in a southerly direction along the Penn Central Railroad and the Corporation Line as it follows an irregular path to Georgesville Road, south on centerline of Georgesville Road to beginning. (Ord. 1016-73.)
