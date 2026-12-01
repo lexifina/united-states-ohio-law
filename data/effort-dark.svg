@@ -1,125 +1,147 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="752" viewBox="0 0 880 752" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
-<rect x="0.5" y="0.5" width="879" height="751" rx="6" fill="#0d1117" stroke="#3d444d"/>
-<text x="24" y="38" font-size="16" font-weight="600" fill="#f0f6fc">Ohio law as a git history</text>
-<rect x="255.0" y="24.5" width="61" height="20" rx="10" fill="none" stroke="#3d444d"/>
-<text x="285.4" y="38.5" font-size="11.5" font-weight="500" text-anchor="middle" fill="#9198a1">7e79354</text>
-<rect x="323.8" y="24.5" width="157" height="20" rx="10" fill="none" stroke="#3d444d"/>
-<text x="402.2" y="38.5" font-size="11.5" font-weight="500" text-anchor="middle" fill="#9198a1">record to Nov 11, 2026</text>
-<rect x="488.6" y="24.5" width="131" height="20" rx="10" fill="none" stroke="#3d444d"/>
-<text x="554.2" y="38.5" font-size="11.5" font-weight="500" text-anchor="middle" fill="#9198a1">freshness: current</text>
-<rect x="24.5" y="60.5" width="831" height="58" rx="6" fill="#0d1117" stroke="#3d444d"/>
-<text x="40.0" y="87" font-size="20" font-weight="600" fill="#f0f6fc">1,526</text>
-<text x="40.0" y="106" font-size="12" fill="#9198a1">acts</text>
-<line x1="190.4" y1="61" x2="190.4" y2="118" stroke="#3d444d"/>
-<text x="206.4" y="87" font-size="20" font-weight="600" fill="#f0f6fc">1,526</text>
-<text x="206.4" y="106" font-size="12" fill="#9198a1">changes, as commits</text>
-<line x1="356.8" y1="61" x2="356.8" y2="118" stroke="#3d444d"/>
-<text x="372.8" y="87" font-size="20" font-weight="600" fill="#f0f6fc">36,006</text>
-<text x="372.8" y="106" font-size="12" fill="#9198a1">provision files</text>
-<line x1="523.2" y1="61" x2="523.2" y2="118" stroke="#3d444d"/>
-<text x="539.2" y="87" font-size="20" font-weight="600" fill="#f0f6fc">2</text>
-<text x="539.2" y="106" font-size="12" fill="#9198a1">laws and publishers credited</text>
-<line x1="689.6" y1="61" x2="689.6" y2="118" stroke="#3d444d"/>
-<text x="705.6" y="87" font-size="20" font-weight="600" fill="#f0f6fc">1985–2026</text>
-<text x="705.6" y="106" font-size="12" fill="#9198a1">years of history</text>
-<rect x="24.5" y="134.5" width="831" height="248" rx="6" fill="#0d1117" stroke="#3d444d"/>
-<text x="40.5" y="160.5" font-size="14" font-weight="600" fill="#f0f6fc">Changes by the year they took effect</text>
-<line x1="80.5" y1="330.5" x2="839.5" y2="330.5" stroke="#3d444d" stroke-width="1"/>
-<text x="72.5" y="334.5" font-size="11" text-anchor="end" fill="#9198a1">0</text>
-<line x1="80.5" y1="293.0" x2="839.5" y2="293.0" stroke="#3d444d" stroke-width="0.6" stroke-dasharray="3 3"/>
-<text x="72.5" y="297.0" font-size="11" text-anchor="end" fill="#9198a1">200</text>
-<line x1="80.5" y1="255.5" x2="839.5" y2="255.5" stroke="#3d444d" stroke-width="0.6" stroke-dasharray="3 3"/>
-<text x="72.5" y="259.5" font-size="11" text-anchor="end" fill="#9198a1">400</text>
-<line x1="80.5" y1="218.0" x2="839.5" y2="218.0" stroke="#3d444d" stroke-width="0.6" stroke-dasharray="3 3"/>
-<text x="72.5" y="222.0" font-size="11" text-anchor="end" fill="#9198a1">600</text>
-<line x1="80.5" y1="180.5" x2="839.5" y2="180.5" stroke="#3d444d" stroke-width="0.6" stroke-dasharray="3 3"/>
-<text x="72.5" y="184.5" font-size="11" text-anchor="end" fill="#9198a1">800</text>
-<rect x="81.10" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>1985: 1 change took effect</title></rect>
-<text x="89.5" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">1985</text>
-<rect x="117.24" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>1987: 7 changes took effect</title></rect>
-<text x="179.9" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">1990</text>
-<rect x="189.53" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>1991: 2 changes took effect</title></rect>
-<rect x="261.81" y="326.4" width="16.87" height="4.1" rx="1.5" fill="#2ea043"><title>1995: 22 changes took effect</title></rect>
-<text x="270.2" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">1995</text>
-<rect x="279.89" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>1996: 4 changes took effect</title></rect>
-<rect x="316.03" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>1998: 2 changes took effect</title></rect>
-<rect x="352.17" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2000: 3 changes took effect</title></rect>
-<text x="360.6" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">2000</text>
-<rect x="370.24" y="327.5" width="16.87" height="3.0" rx="1.5" fill="#2ea043"><title>2001: 16 changes took effect</title></rect>
-<rect x="388.31" y="327.7" width="16.87" height="2.8" rx="1.5" fill="#2ea043"><title>2002: 15 changes took effect</title></rect>
-<rect x="406.39" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2003: 8 changes took effect</title></rect>
-<rect x="424.46" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2004: 1 change took effect</title></rect>
-<rect x="442.53" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2005: 5 changes took effect</title></rect>
-<text x="451.0" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">2005</text>
-<rect x="460.60" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2006: 4 changes took effect</title></rect>
-<rect x="478.67" y="327.5" width="16.87" height="3.0" rx="1.5" fill="#2ea043"><title>2007: 16 changes took effect</title></rect>
-<rect x="496.74" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2008: 6 changes took effect</title></rect>
-<rect x="532.89" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2010: 8 changes took effect</title></rect>
-<text x="541.3" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">2010</text>
-<rect x="550.96" y="326.9" width="16.87" height="3.6" rx="1.5" fill="#2ea043"><title>2011: 19 changes took effect</title></rect>
-<rect x="569.03" y="328.8" width="16.87" height="1.7" rx="1.5" fill="#2ea043"><title>2012: 9 changes took effect</title></rect>
-<rect x="587.10" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2013: 7 changes took effect</title></rect>
-<rect x="605.17" y="327.9" width="16.87" height="2.6" rx="1.5" fill="#2ea043"><title>2014: 14 changes took effect</title></rect>
-<rect x="623.24" y="328.2" width="16.87" height="2.2" rx="1.5" fill="#2ea043"><title>2015: 12 changes took effect</title></rect>
-<text x="631.7" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">2015</text>
-<rect x="641.31" y="320.0" width="16.87" height="10.5" rx="1.5" fill="#2ea043"><title>2016: 56 changes took effect</title></rect>
-<rect x="659.39" y="322.6" width="16.87" height="7.9" rx="1.5" fill="#2ea043"><title>2017: 42 changes took effect</title></rect>
-<rect x="677.46" y="328.2" width="16.87" height="2.2" rx="1.5" fill="#2ea043"><title>2018: 12 changes took effect</title></rect>
-<rect x="695.53" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2019: 4 changes took effect</title></rect>
-<rect x="713.60" y="326.6" width="16.87" height="3.9" rx="1.5" fill="#2ea043"><title>2020: 21 changes took effect</title></rect>
-<text x="722.0" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">2020</text>
-<rect x="731.67" y="316.6" width="16.87" height="13.9" rx="1.5" fill="#2ea043"><title>2021: 74 changes took effect</title></rect>
-<rect x="749.74" y="323.8" width="16.87" height="6.8" rx="1.5" fill="#2ea043"><title>2022: 36 changes took effect</title></rect>
-<rect x="767.81" y="327.3" width="16.87" height="3.2" rx="1.5" fill="#2ea043"><title>2023: 17 changes took effect</title></rect>
-<rect x="785.89" y="329.0" width="16.87" height="1.5" rx="1.5" fill="#2ea043"><title>2024: 5 changes took effect</title></rect>
-<rect x="803.96" y="269.9" width="16.87" height="60.6" rx="1.5" fill="#2ea043"><title>2025: 323 changes took effect</title></rect>
-<text x="812.4" y="346.5" font-size="11" text-anchor="middle" fill="#9198a1">2025</text>
-<rect x="822.03" y="188.9" width="16.87" height="141.6" rx="1.5" fill="#2ea043"><title>2026: 755 changes took effect</title></rect>
-<text x="830.5" y="182.9" font-size="11" font-weight="600" text-anchor="middle" fill="#f0f6fc">755 in 2026</text>
-<text x="40.5" y="368.5" font-size="11.5" fill="#9198a1">1,526 changes dated by their in-force day. History type: current-only.</text>
-<rect x="24.5" y="396.5" width="831" height="152" rx="6" fill="#0d1117" stroke="#3d444d"/>
-<text x="40.5" y="422.5" font-size="14" font-weight="600" fill="#f0f6fc">Completeness, checked against the official sources on Nov 13, 2026</text>
-<text x="40.5" y="446.5" font-size="13" fill="#f0f6fc">Constitution</text>
-<text x="40.5" y="462.5" font-size="11.5" fill="#9198a1">held in the repository</text>
-<text x="424.0" y="450.5" font-size="13" font-weight="600" text-anchor="end" fill="#2ea043">held</text>
-<text x="40.5" y="482.5" font-size="13" fill="#f0f6fc">State code</text>
-<text x="40.5" y="498.5" font-size="11.5" fill="#9198a1">973 of 973 chapters</text>
-<g><title>State code: 100%</title><rect x="276.5" y="479.5" width="91.5" height="8" rx="4" fill="#262c36"/><rect x="276.5" y="479.5" width="91.5" height="8" rx="4" fill="#2ea043"/></g>
-<text x="424.0" y="486.5" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">100%</text>
-<text x="40.5" y="518.5" font-size="13" fill="#f0f6fc">Amendment history</text>
-<text x="40.5" y="534.5" font-size="11.5" fill="#9198a1">0 of 33,184 ORC section files changed…</text>
-<text x="424.0" y="522.5" font-size="13" font-weight="600" text-anchor="end" fill="#9198a1">current text only</text>
-<text x="456.0" y="446.5" font-size="13" fill="#f0f6fc">Case law</text>
-<text x="456.0" y="462.5" font-size="11.5" fill="#9198a1">149,851 of the 154,247 published decisions in CAP (to 2018)</text>
-<g><title>Case law: 97%</title><rect x="692.0" y="443.5" width="91.5" height="8" rx="4" fill="#262c36"/><rect x="692.0" y="443.5" width="88.9" height="8" rx="4" fill="#2ea043"/></g>
-<text x="839.5" y="450.5" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">97%</text>
-<text x="456.0" y="482.5" font-size="13" fill="#f0f6fc">Local law</text>
-<text x="456.0" y="498.5" font-size="11.5" fill="#9198a1">county and city ordinances</text>
-<text x="839.5" y="486.5" font-size="13" font-weight="600" text-anchor="end" fill="#9198a1">none held</text>
-<text x="456.0" y="518.5" font-size="13" fill="#f0f6fc">Verdict</text>
-<text x="456.0" y="534.5" font-size="11.5" fill="#9198a1">Holds all 973 chapters listed on the Ohio Revised Code title…</text>
-<text x="839.5" y="522.5" font-size="13" font-weight="600" text-anchor="end" fill="#9198a1"></text>
-<rect x="24.5" y="562.5" width="831" height="152" rx="6" fill="#0d1117" stroke="#3d444d"/>
-<text x="40.5" y="588.5" font-size="14" font-weight="600" fill="#f0f6fc">Correctness of what is held</text>
-<text x="40.5" y="612.5" font-size="13" fill="#f0f6fc">Changes with an in-force date</text>
-<text x="40.5" y="628.5" font-size="11.5" fill="#9198a1">share of changes</text>
-<g><title>Changes with an in-force date: 100%</title><rect x="276.5" y="609.5" width="91.5" height="8" rx="4" fill="#262c36"/><rect x="276.5" y="609.5" width="91.5" height="8" rx="4" fill="#2ea043"/></g>
-<text x="424.0" y="616.5" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">100%</text>
-<text x="40.5" y="648.5" font-size="13" fill="#f0f6fc">Changes citing their official source</text>
-<text x="40.5" y="664.5" font-size="11.5" fill="#9198a1">a Source line or link in the commit</text>
-<g><title>Changes citing their official source: 100%</title><rect x="276.5" y="645.5" width="91.5" height="8" rx="4" fill="#262c36"/><rect x="276.5" y="645.5" width="91.5" height="8" rx="4" fill="#2ea043"/></g>
-<text x="424.0" y="652.5" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">100%</text>
-<text x="40.5" y="684.5" font-size="13" fill="#f0f6fc">Checked against the official source</text>
-<text x="40.5" y="700.5" font-size="11.5" fill="#9198a1">Ohio Legislative Service Commission (codes.ohio.gov)</text>
-<text x="424.0" y="688.5" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">Nov 11, 2026</text>
-<text x="456.0" y="612.5" font-size="13" fill="#f0f6fc">global-law's checks</text>
-<text x="456.0" y="628.5" font-size="11.5" fill="#9198a1">0 problems, 2 warnings</text>
-<text x="839.5" y="616.5" font-size="13" font-weight="600" text-anchor="end" fill="#2ea043">passes</text>
-<text x="456.0" y="648.5" font-size="13" fill="#f0f6fc">Corpora for this state in global-law</text>
-<text x="456.0" y="664.5" font-size="11.5" fill="#9198a1">state acts: 1, case law: 3</text>
-<text x="839.5" y="652.5" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">4</text>
-<text x="456.0" y="684.5" font-size="13" fill="#f0f6fc">Record runs to</text>
-<text x="456.0" y="700.5" font-size="11.5" fill="#9198a1">freshness status: current</text>
-<text x="839.5" y="688.5" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">Nov 11, 2026</text>
-<text x="24" y="736" font-size="11.5" fill="#9198a1">lexifina/united-states-ohio-law at 7e79354, built 2026-11-13. Changes exclude documentation commits. Scope: 1526 acts, 1526 dated versions from 1985-07-01 to…</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="803" viewBox="0 0 880 803" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<style>@font-face{font-family:'Manrope';font-weight:100 900;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'JetBrains Mono';font-weight:100 900;src:url(data:font/woff2;base64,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) format('woff2')}</style>
+<defs><linearGradient id="yg-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fbf7f"/><stop offset="1" stop-color="#3fbf7f" stop-opacity="0.35"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="879" height="802" rx="8" fill="#0c120f" stroke="#26332c"/>
+<rect x="710.6" y="27" width="141.4" height="24" rx="12" fill="#141c18"/>
+<text x="781.3" y="43" text-anchor="middle" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#93a69b">record to Nov 30, 2026</text>
+<text x="28" y="44" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e9f2ec">Ohio law as a git history</text>
+<rect x="28" y="70" width="824" height="72" rx="8" fill="#141c18"/>
+<text x="44.0" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e9f2ec">7,571</text>
+<text x="44.0" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#93a69b">units of law</text>
+<line x1="152.9" y1="86" x2="152.9" y2="126" stroke="#26332c"/>
+<text x="168.9" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e9f2ec">29,887</text>
+<text x="168.9" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#93a69b">changes, as commits</text>
+<line x1="316.4" y1="86" x2="316.4" y2="126" stroke="#26332c"/>
+<text x="332.4" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e9f2ec">71,403</text>
+<text x="332.4" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#93a69b">provision files</text>
+<line x1="461.2" y1="86" x2="461.2" y2="126" stroke="#26332c"/>
+<text x="477.2" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e9f2ec">8</text>
+<text x="477.2" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#93a69b">laws and publishers credited</text>
+<line x1="675.8" y1="86" x2="675.8" y2="126" stroke="#26332c"/>
+<text x="691.8" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#e9f2ec">1912–2026</text>
+<text x="691.8" y="126" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#93a69b">years of history</text>
+<rect x="28" y="160" width="824" height="236" rx="8" fill="#141c18"/>
+<text x="46" y="188" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e9f2ec">Changes by the year they took effect</text>
+<line x1="90" y1="346.0" x2="834" y2="346.0" stroke="#1f2a24"/>
+<text x="82" y="350.0" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">0</text>
+<line x1="90" y1="318.4" x2="834" y2="318.4" stroke="#1f2a24" stroke-dasharray="3 3"/>
+<text x="82" y="322.4" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1,000</text>
+<line x1="90" y1="290.8" x2="834" y2="290.8" stroke="#1f2a24" stroke-dasharray="3 3"/>
+<text x="82" y="294.8" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">2,000</text>
+<line x1="90" y1="263.2" x2="834" y2="263.2" stroke="#1f2a24" stroke-dasharray="3 3"/>
+<text x="82" y="267.2" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">3,000</text>
+<line x1="90" y1="235.6" x2="834" y2="235.6" stroke="#1f2a24" stroke-dasharray="3 3"/>
+<text x="82" y="239.6" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">4,000</text>
+<line x1="90" y1="208.0" x2="834" y2="208.0" stroke="#1f2a24" stroke-dasharray="3 3"/>
+<text x="82" y="212.0" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">5,000</text>
+<rect x="90.40" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1912: 1 change took effect</title></rect>
+<text x="145.0" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1920</text>
+<text x="209.7" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1930</text>
+<rect x="271.55" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1940: 1 change took effect</title></rect>
+<text x="274.4" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1940</text>
+<text x="339.1" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1950</text>
+<rect x="355.65" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1953: 2 changes took effect</title></rect>
+<rect x="362.12" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1954: 3 changes took effect</title></rect>
+<rect x="394.47" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1959: 1 change took effect</title></rect>
+<text x="403.8" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1960</text>
+<rect x="420.35" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1963: 1 change took effect</title></rect>
+<rect x="426.82" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1964: 1 change took effect</title></rect>
+<rect x="446.23" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1967: 3 changes took effect</title></rect>
+<rect x="452.70" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1968: 3 changes took effect</title></rect>
+<text x="468.5" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1970</text>
+<rect x="491.51" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1974: 33 changes took effect</title></rect>
+<rect x="497.98" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1975: 9 changes took effect</title></rect>
+<rect x="504.45" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1976: 8 changes took effect</title></rect>
+<rect x="510.92" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1977: 12 changes took effect</title></rect>
+<rect x="517.39" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1978: 40 changes took effect</title></rect>
+<rect x="523.86" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1979: 3 changes took effect</title></rect>
+<rect x="530.33" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1980: 11 changes took effect</title></rect>
+<text x="533.2" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1980</text>
+<rect x="536.80" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1981: 17 changes took effect</title></rect>
+<rect x="543.27" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1982: 54 changes took effect</title></rect>
+<rect x="549.74" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1983: 45 changes took effect</title></rect>
+<rect x="556.21" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1984: 44 changes took effect</title></rect>
+<rect x="562.68" y="340.9" width="5.67" height="5.1" rx="1.5" fill="url(#yg-dark)"><title>1985: 184 changes took effect</title></rect>
+<rect x="569.15" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1986: 19 changes took effect</title></rect>
+<rect x="575.62" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1987: 44 changes took effect</title></rect>
+<rect x="582.09" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1988: 17 changes took effect</title></rect>
+<rect x="588.56" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1989: 28 changes took effect</title></rect>
+<rect x="595.03" y="342.9" width="5.67" height="3.1" rx="1.5" fill="url(#yg-dark)"><title>1990: 111 changes took effect</title></rect>
+<text x="597.9" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">1990</text>
+<rect x="601.50" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1991: 52 changes took effect</title></rect>
+<rect x="607.97" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1992: 20 changes took effect</title></rect>
+<rect x="614.43" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1993: 54 changes took effect</title></rect>
+<rect x="620.90" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1994: 28 changes took effect</title></rect>
+<rect x="627.37" y="344.5" width="5.67" height="1.5" rx="1.5" fill="url(#yg-dark)"><title>1995: 56 changes took effect</title></rect>
+<rect x="633.84" y="344.0" width="5.67" height="2.0" rx="1.5" fill="url(#yg-dark)"><title>1996: 74 changes took effect</title></rect>
+<rect x="640.31" y="344.4" width="5.67" height="1.6" rx="1.5" fill="url(#yg-dark)"><title>1997: 58 changes took effect</title></rect>
+<rect x="646.78" y="343.7" width="5.67" height="2.3" rx="1.5" fill="url(#yg-dark)"><title>1998: 83 changes took effect</title></rect>
+<rect x="653.25" y="344.1" width="5.67" height="1.9" rx="1.5" fill="url(#yg-dark)"><title>1999: 69 changes took effect</title></rect>
+<rect x="659.72" y="343.5" width="5.67" height="2.5" rx="1.5" fill="url(#yg-dark)"><title>2000: 90 changes took effect</title></rect>
+<text x="662.6" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">2000</text>
+<rect x="666.19" y="343.4" width="5.67" height="2.6" rx="1.5" fill="url(#yg-dark)"><title>2001: 95 changes took effect</title></rect>
+<rect x="672.66" y="341.9" width="5.67" height="4.1" rx="1.5" fill="url(#yg-dark)"><title>2002: 149 changes took effect</title></rect>
+<rect x="679.13" y="314.6" width="5.67" height="31.4" rx="1.5" fill="url(#yg-dark)"><title>2003: 1,139 changes took effect</title></rect>
+<rect x="685.60" y="314.0" width="5.67" height="32.0" rx="1.5" fill="url(#yg-dark)"><title>2004: 1,160 changes took effect</title></rect>
+<rect x="692.07" y="340.4" width="5.67" height="5.6" rx="1.5" fill="url(#yg-dark)"><title>2005: 204 changes took effect</title></rect>
+<rect x="698.54" y="342.6" width="5.67" height="3.4" rx="1.5" fill="url(#yg-dark)"><title>2006: 124 changes took effect</title></rect>
+<rect x="705.01" y="341.9" width="5.67" height="4.1" rx="1.5" fill="url(#yg-dark)"><title>2007: 150 changes took effect</title></rect>
+<rect x="711.48" y="342.0" width="5.67" height="4.0" rx="1.5" fill="url(#yg-dark)"><title>2008: 146 changes took effect</title></rect>
+<rect x="717.95" y="340.7" width="5.67" height="5.3" rx="1.5" fill="url(#yg-dark)"><title>2009: 193 changes took effect</title></rect>
+<rect x="724.42" y="332.4" width="5.67" height="13.6" rx="1.5" fill="url(#yg-dark)"><title>2010: 492 changes took effect</title></rect>
+<text x="727.3" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">2010</text>
+<rect x="730.89" y="335.6" width="5.67" height="10.3" rx="1.5" fill="url(#yg-dark)"><title>2011: 375 changes took effect</title></rect>
+<rect x="737.36" y="338.1" width="5.67" height="7.9" rx="1.5" fill="url(#yg-dark)"><title>2012: 285 changes took effect</title></rect>
+<rect x="743.83" y="337.4" width="5.67" height="8.6" rx="1.5" fill="url(#yg-dark)"><title>2013: 310 changes took effect</title></rect>
+<rect x="750.30" y="331.0" width="5.67" height="15.0" rx="1.5" fill="url(#yg-dark)"><title>2014: 542 changes took effect</title></rect>
+<rect x="756.77" y="319.1" width="5.67" height="26.9" rx="1.5" fill="url(#yg-dark)"><title>2015: 974 changes took effect</title></rect>
+<rect x="763.23" y="318.6" width="5.67" height="27.4" rx="1.5" fill="url(#yg-dark)"><title>2016: 992 changes took effect</title></rect>
+<rect x="769.70" y="327.3" width="5.67" height="18.7" rx="1.5" fill="url(#yg-dark)"><title>2017: 678 changes took effect</title></rect>
+<rect x="776.17" y="324.1" width="5.67" height="21.9" rx="1.5" fill="url(#yg-dark)"><title>2018: 792 changes took effect</title></rect>
+<rect x="782.64" y="323.9" width="5.67" height="22.1" rx="1.5" fill="url(#yg-dark)"><title>2019: 802 changes took effect</title></rect>
+<rect x="789.11" y="317.4" width="5.67" height="28.6" rx="1.5" fill="url(#yg-dark)"><title>2020: 1,037 changes took effect</title></rect>
+<text x="791.9" y="363" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#93a69b">2020</text>
+<rect x="795.58" y="296.2" width="5.67" height="49.8" rx="1.5" fill="url(#yg-dark)"><title>2021: 1,806 changes took effect</title></rect>
+<rect x="802.05" y="290.7" width="5.67" height="55.3" rx="1.5" fill="url(#yg-dark)"><title>2022: 2,004 changes took effect</title></rect>
+<rect x="808.52" y="285.1" width="5.67" height="60.9" rx="1.5" fill="url(#yg-dark)"><title>2023: 2,205 changes took effect</title></rect>
+<rect x="814.99" y="242.1" width="5.67" height="103.9" rx="1.5" fill="url(#yg-dark)"><title>2024: 3,765 changes took effect</title></rect>
+<rect x="821.46" y="251.3" width="5.67" height="94.7" rx="1.5" fill="url(#yg-dark)"><title>2025: 3,430 changes took effect</title></rect>
+<rect x="827.93" y="214.7" width="5.67" height="131.3" rx="1.5" fill="url(#yg-dark)"><title>2026: 4,759 changes took effect</title></rect>
+<text x="830.8" y="206.7" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#e9f2ec">4,759 in 2026</text>
+<text x="46" y="382" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">29,887 changes dated by their in-force day.</text>
+<rect x="28" y="412" width="824" height="197" rx="8" fill="#141c18"/>
+<text x="46" y="440" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e9f2ec">Completeness, checked against the official sources</text>
+<text x="46.0" y="470" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Constitution</text>
+<text x="46.0" y="491" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">held in the repository</text>
+<text x="420.0" y="470" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#3fbf7f">held</text>
+<text x="460.0" y="470" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Case law</text>
+<text x="460.0" y="491" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">149,851 of the 154,168 published decisions in CAP (to 2018)</text>
+<g><title>Case law: 97%</title><rect x="708.0" y="464.0" width="62.0" height="4" rx="2" fill="#1f2b25"/><rect x="708.0" y="464.0" width="60.3" height="4" rx="2" fill="#3fbf7f"/></g>
+<text x="834.0" y="470" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#e9f2ec">97%</text>
+<text x="46.0" y="515" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">State code</text>
+<text x="46.0" y="536" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">973 of 973 chapters</text>
+<g><title>State code: 100%</title><rect x="294.0" y="509.0" width="62.0" height="4" rx="2" fill="#1f2b25"/><rect x="294.0" y="509.0" width="62.0" height="4" rx="2" fill="#3fbf7f"/></g>
+<text x="420.0" y="515" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#e9f2ec">100%</text>
+<text x="460.0" y="515" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Local law</text>
+<text x="460.0" y="536" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">1 city or county codes</text>
+<text x="834.0" y="515" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#3fbf7f">held</text>
+<text x="46.0" y="560" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Amendment history</text>
+<text x="46.0" y="581" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">current text as published</text>
+<text x="420.0" y="560" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#e9f2ec">current text only</text>
+<rect x="28" y="625" width="824" height="152" rx="8" fill="#141c18"/>
+<text x="46" y="653" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e9f2ec">Correctness of what is held</text>
+<text x="46.0" y="683" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Changes with an in-force date</text>
+<text x="46.0" y="704" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">share of changes</text>
+<g><title>Changes with an in-force date: 100%</title><rect x="294.0" y="677.0" width="62.0" height="4" rx="2" fill="#1f2b25"/><rect x="294.0" y="677.0" width="62.0" height="4" rx="2" fill="#3fbf7f"/></g>
+<text x="420.0" y="683" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#e9f2ec">100%</text>
+<text x="460.0" y="683" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Corpora for this state in global-law</text>
+<text x="460.0" y="704" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">state acts: 1, case law: 3</text>
+<text x="834.0" y="683" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#e9f2ec">4</text>
+<text x="46.0" y="728" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Changes citing their official source</text>
+<text x="46.0" y="749" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">a Source line or link in the commit</text>
+<g><title>Changes citing their official source: 100%</title><rect x="294.0" y="722.0" width="62.0" height="4" rx="2" fill="#1f2b25"/><rect x="294.0" y="722.0" width="62.0" height="4" rx="2" fill="#3fbf7f"/></g>
+<text x="420.0" y="728" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#e9f2ec">100%</text>
+<text x="460.0" y="728" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e9f2ec">Checked against the official source</text>
+<text x="460.0" y="749" font-family="Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#93a69b">Ohio Legislative Service Commission (codes.ohio.gov)</text>
+<text x="834.0" y="728" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#e9f2ec">Dec 1, 2026</text>
 </svg>
