@@ -13,12 +13,12 @@ The law of Ohio as a git history: one file per provision, with `git blame` and `
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `legal-system/` | Ohio legal system: open facts (4 entries, Wikidata) | 1 | One version, 2026-10-29 (first build) |
+| `code/legal-system/` | Ohio legal system: open facts (4 entries, Wikidata) | 1 | One version, 2026-10-29 (first build) |
 | `constitution-article-NN/` | Constitution of the State of Ohio: 19 articles | 1 | 226 sections; each article dated by the day of the capture read (2025-07-15 to 2026-07-16) |
 | `orc-chapter-NNNN/` | Ohio Revised Code: 973 of the 973 chapters listed on the title pages | 1 | 33184 sections; 968 chapters from archive captures and five newly listed chapters from live official pages |
 | `oac-rule-NNN-N-NN/` | Ohio Administrative Code: one act per rule | 1 | Current official text; each rule dated by its own Effective label |
 
-**Source.** The Ohio Revised Code and the Ohio Constitution are published by the Legislative Service Commission on [codes.ohio.gov](https://codes.ohio.gov/). The original 968 chapter texts and 19 Constitution articles were read from Internet Archive copies of official pages. Chapters 1314, 1316, 1357, 3957 and 4151 were added from current official pages on 11 November 2026. Each chapter page prints every section's full text with its "Effective" date and "Latest Legislation"; both are kept as the section's last line. The four Wikidata facts of the first build (`legal-system/`) are kept.
+**Source.** The Ohio Revised Code and the Ohio Constitution are published by the Legislative Service Commission on [codes.ohio.gov](https://codes.ohio.gov/). The original 968 chapter texts and 19 Constitution articles were read from Internet Archive copies of official pages. Chapters 1314, 1316, 1357, 3957 and 4151 were added from current official pages on 11 November 2026. Each chapter page prints every section's full text with its "Effective" date and "Latest Legislation"; both are kept as the section's last line. The four Wikidata facts of the first build (`code/legal-system/`) are kept.
 
 ## Dates
 
@@ -30,7 +30,7 @@ Every version is read back from git on the day it took effect and on the day bef
 
 ## What "author" means
 
-The author of a commit is the law that made the change, with an e-mail address that cannot exist (`<law key>@codes-ohio-gov.invalid`). No dated history is available, so every commit is credited to the publisher (codes.ohio.gov, or Wikidata for `legal-system/`) as "oldest version available". The committer is always Lexifina.
+The author of a commit is the law that made the change, with an e-mail address that cannot exist (`<law key>@codes-ohio-gov.invalid`). No dated history is available, so every commit is credited to the publisher (codes.ohio.gov, or Wikidata for `code/legal-system/`) as "oldest version available". The committer is always Lexifina.
 
 ## Limits
 
